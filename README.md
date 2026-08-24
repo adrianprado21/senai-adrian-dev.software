@@ -1,0 +1,1 @@
+# senai-adrian-dev.software
